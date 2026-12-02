@@ -1,9 +1,42 @@
-Nama Proyek : Sistem Informasi Pemesaanan Jasa Fotokopi dan Print Berbasis Web
+Nama Proyek :Sistem Informasi Pemesanan Jasa Fotokopi dan Print Berbasis Web
 
 Latar belakanng : 
+Mahasiswa di lingkungan kampus hampir setiap hari membutuhkan jasa fotokopi dan print untuk tugas, laporan, dan keperluan administrasi. Pemesanan masih dilakukan dengan datang langsung ke tempat usaha, menyerahkan file atau dokumen, dan menunggu giliran. Cara ini membuat pencatatan pesanan, penentuan biaya, dan pemantauan proses cetak bergantung pada pencatatan manual oleh petugas.
+
+Karena itu dibutuhkan sistem berbasis web yang memungkinkan mahasiswa memesan secara daring dari mana saja. Pelanggan dapat melihat layanan dan harga, mengunggah file PDF atau Word, memilih jenis kertas, jumlah halaman dan salinan, lalu mendapat estimasi biaya dan nomor pesanan. Di sisi lain, admin atau pemilik usaha dapat mengelola pesanan, file, harga, status pemrosesan, dan rekap transaksi secara terstruktur. Sistem dibangun dengan PHP Native dan MySQL.
 
 Permasalahan : 
+1.Pelanggan harus datang langsung dan mengantre, sehingga antrean menumpuk pada jam-jam sibuk.
+2.Pencatatan pesanan secara manual rawan salah, misalnya jumlah salinan, jenis kertas, atau catatan khusus pelanggan.
+3.Pelanggan tidak bisa mengetahui perkiraan biaya dan status pesanan (menunggu, diproses, atau selesai) tanpa bertanya langsung ke petugas.
+4.File pelanggan dan data pesanan tidak tersimpan dalam satu tempat yang terorganisir, sehingga sulit ditelusuri.
+5.Pemilik usaha kesulitan mengelola daftar layanan, harga, dan rekap transaksi harian secara terstruktur.
 
 Tujuan Sistem : 
+1.Mengurangi antrean pelanggan dengan menyediakan pemesanan secara daring.
+2.Mengurangi kesalahan pencatatan pesanan melalui formulir, validasi data dan file, serta nomor pesanan unik.
+3.Memberikan informasi layanan, harga, jam operasional, estimasi biaya otomatis, dan status pesanan kepada pelanggan.
+4.Membantu admin melihat dan mengunduh file pesanan, memperbarui status, serta mengelola layanan dan harga.
+5.Membantu pemilik usaha mengelola transaksi lebih terstruktur melalui rekap transaksi harian.
 
 Ruang Lingkup : 
+Yang dicakup sistem:
+
+Menampilkan informasi layanan, harga, dan jam operasional.
+Mengunggah file PDF atau Word.
+Memilih jenis layanan, jenis kertas, jumlah halaman, dan jumlah salinan, serta menambahkan catatan pesanan.
+Menghitung estimasi biaya secara otomatis dan menghasilkan nomor pesanan.
+Menampilkan status pesanan: Menunggu, Diproses, atau Selesai.
+Login admin, melihat dan mengunduh file pesanan, serta memperbarui status pesanan.
+Mengelola layanan dan harga (tambah, ubah, nonaktifkan).
+Menampilkan rekap transaksi berdasarkan tanggal.
+Validasi data dan file pesanan.
+
+Yang tidak dicakup sistem:
+
+Payment gateway (pembayaran online).
+Pengiriman hasil cetak.
+Integrasi langsung dengan mesin printer atau fotokopi.
+Sistem rekomendasi layanan.
+
+Pengguna sistem ada dua kelas, yaitu pelanggan atau mahasiswa dan admin atau pemilik usaha. Sistem berjalan sebagai aplikasi web mandiri yang diakses lewat browser.
