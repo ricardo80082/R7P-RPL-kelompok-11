@@ -1,0 +1,11 @@
+Nama Proyek :Sistem Informasi Pemesanan Jasa Fotokopi dan Print Berbasis Web
+
+Platform: Website
+
+Bahasa Pemrograman: PHP Native
+
+Database: MySQL
+
+Dokumen Implementasi Lengkap (Source Code dan Database):
+
+https://drive.google.com/drive/folders/1EMPoLFuZO8oK-rYerv7d0v82WkAoTug0?usp=sharing
